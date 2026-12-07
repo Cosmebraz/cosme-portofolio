@@ -19,7 +19,7 @@ body{
 main {
   /* 1. Adicionámos as cores do gradiente corretamente */
   /* 2. Removemos a barra inicial do caminho da imagem para evitar erros de diretório */
-  background-image: linear-gradient(rgba(0, 0, 0, 0.966), rgba(0, 0, 0, 0.925)), url("/IMG/foto.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.966), rgba(0, 0, 0, 0.925)), url("./IMG/foto.jpg");
   
   background-attachment: fixed;
   background-repeat: no-repeat;
@@ -103,7 +103,7 @@ main {
 }
             
 main{
-    background-image: linear-gradient(rgba(0, 0, 0, 0.509)), url("/IMG/1791074491250.jpg");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.509)), url("./IMG/1791074491250.jpg");
     background-attachment: fixed;
     background-repeat: no-repeat;
     background-position: 50% 20%; /* Força a imagem a alinhar-se mais ao topo, mostrando melhor o rosto */
