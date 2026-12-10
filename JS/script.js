@@ -61,3 +61,5 @@ btnDownload.addEventListener('click', function() {
     link.click();
     document.body.removeChild(link);
 });
+
+
